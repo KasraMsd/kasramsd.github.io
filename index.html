@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kasra Masoudi is a PhD student at EPFL interested in theoretical computer science and quantum computation.">
+  <title>Kasra Masoudi | EPFL</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --text: #20252b;
+      --secondary: #555d65;
+      --link: #234f81;
+      --rule: #d6dbe0;
+      --serif: "STIX Two Text", Georgia, "Times New Roman", serif;
+      --sans: "Source Sans 3", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--text);
+      font: 1.125rem/1.55 var(--serif);
+    }
+    main {
+      width: min(100% - 3rem, 47rem);
+      margin: clamp(2.75rem, 8vw, 6rem) auto;
+    }
+    h1, h2, p, ul { margin: 0; }
+    h1, h2 { font-weight: 500; }
+    h1 {
+      margin-bottom: 1.25rem;
+      font-size: clamp(2.8rem, 7vw, 4rem);
+      line-height: 1.02;
+      letter-spacing: -.04em;
+    }
+    header p { max-width: 38rem; }
+    header p + p { margin-top: .65rem; }
+    a {
+      color: var(--link);
+      text-decoration-thickness: .06em;
+      text-underline-offset: .2em;
+    }
+    a:hover { text-decoration-thickness: .12em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .35rem 1.5rem;
+      margin-top: 1.25rem;
+      font: .9375rem/1.6 var(--sans);
+    }
+    section {
+      border-top: 1px solid var(--rule);
+      margin-top: 2rem;
+      padding-top: 1.15rem;
+    }
+    h2 {
+      font-size: 1.55rem;
+      line-height: 1.25;
+      letter-spacing: -.02em;
+      margin-bottom: 1rem;
+    }
+    ul { padding: 0; list-style: none; }
+    .entry {
+      display: grid;
+      grid-template-columns: 3.25rem minmax(0, 1fr);
+      gap: .75rem;
+    }
+    .entry + .entry { margin-top: 1.25rem; }
+    .year, .details {
+      color: var(--secondary);
+      font: .9375rem/1.55 var(--sans);
+    }
+    .year { padding-top: .2rem; font-variant-numeric: tabular-nums; }
+    .title { font-size: 1.18rem; line-height: 1.4; }
+    .details { margin-top: .2rem; }
+    @media (max-width: 32rem) {
+      main { width: calc(100% - 2.5rem); }
+      .entry { grid-template-columns: 1fr; gap: .12rem; }
+      .year { padding-top: 0; }
+      nav { gap: .35rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Kasra Masoudi</h1>
+      <p>I’m a PhD student at EPFL in Lausanne. My research interests are theoretical computer science and quantum computation.</p>
+      <p>Before EPFL, I completed my MSc in mathematics at Simon Fraser University, where I worked with Nadish de Silva.</p>
+      <nav aria-label="Contact and profiles">
+        <a href="mailto:kasra.masoudi@epfl.ch">kasra.masoudi@epfl.ch</a>
+        <a href="https://people.epfl.ch/kasra.masoudi?lang=en">EPFL profile</a>
+        <a href="https://github.com/KasraMsd">GitHub</a>
+      </nav>
+    </header>
+
+    <section aria-labelledby="publications">
+      <h2 id="publications">Publications</h2>
+      <ul>
+        <li class="entry">
+          <time class="year" datetime="2024">2024</time>
+          <div>
+            <p class="title"><a href="https://arxiv.org/abs/2405.05215">Restricted Randomized Benchmarking with Universal Gates of Fixed Sequence Length</a></p>
+            <p class="details">Mohsen Mehrani, Kasra Masoudi, Rawad Mezher, Elham Kashefi, and Debasis Sadhukhan<br>arXiv preprint</p>
+          </div>
+        </li>
+        <li class="entry">
+          <time class="year" datetime="2023">2023</time>
+          <div>
+            <p class="title"><a href="https://doi.org/10.1080/03081087.2022.2083055">A strict inequality on the energy of edge partitioning of graphs</a></p>
+            <p class="details">Saieed Akbari, Kasra Masoudi, and Sina Kalantarzadeh<br><i>Linear and Multilinear Algebra</i> 71, 1858–1862</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="announcements">
+      <h2 id="announcements">Announcements</h2>
+      <ul>
+        <li class="entry">
+          <time class="year" datetime="2026">2026</time>
+          <p>I defended my MSc thesis, <a href="https://theses.lib.sfu.ca/show/9240">The Channel Representation and Non-Clifford Resources</a>, at Simon Fraser University.</p>
+        </li>
+        <li class="entry">
+          <time class="year" datetime="2025">2025</time>
+          <p>I presented joint work with Matthew Amy and Nadish de Silva on the channel representation and non-Clifford resources at <a href="https://qpl2025.github.io/program/">QPL 2025</a> in Varna.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
